@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Editor</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="ribbon">
+            <button id="btn-bold" title="Bold">Bold</button>
+            <button id="btn-italic" title="Italic">Italic</button>
+            <button id="btn-heading" title="Heading">Heading</button>
+            <button id="btn-link" title="Link">Link</button>
+            <button id="btn-image" title="Image">Image</button>
+            <button id="btn-code" title="Code">Code</button>
+            <button id="btn-list" title="Bullet List">List</button>
+            <button id="btn-numbered" title="Numbered List">Numbered</button>
+            <button id="btn-quote" title="Quote">Quote</button>
+        </div>
+
+        <div class="editor-container">
+            <div class="editor-section">
+                <div class="section-title">Markdown Editor</div>
+                <textarea id="editor" placeholder="Start writing your markdown here..."></textarea>
+            </div>
+            <div class="editor-section">
+                <div class="section-title">Preview</div>
+                <div id="preview"></div>
+            </div>
+        </div>
+
+        <div class="actions">
+            <button class="btn btn-verify" id="btn-verify">Verify</button>
+            <button class="btn btn-send" id="btn-send">Send</button>
+        </div>
+    </div>
+
+    <script type="module" src="dist/main.js"></script>
+</body>
+</html>

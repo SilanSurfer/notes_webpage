@@ -1,0 +1,20 @@
+{
+  "name": "notes_webpage",
+  "version": "1.0.0",
+  "description": "Simple Markdown Editor with TypeScript",
+  "type": "module",
+  "main": "dist/main.js",
+  "private": true,
+  "scripts": {
+    "build": "bun build src/main.ts --outdir dist --target browser --format esm",
+    "watch": "bun build src/main.ts --outdir dist --target browser --format esm --watch",
+    "dev": "bun build src/main.ts --outdir dist --target browser --format esm --watch",
+    "serve": "bunx serve -p 3000"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

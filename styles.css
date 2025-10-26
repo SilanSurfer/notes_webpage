@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.ribbon {
+    background: #2c3e50;
+    padding: 12px 15px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.ribbon button {
+    background: #34495e;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.ribbon button:hover {
+    background: #4a5f7f;
+}
+
+.editor-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    background: white;
+}
+
+.editor-section {
+    background: white;
+}
+
+.section-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#editor {
+    width: 100%;
+    min-height: 500px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    resize: vertical;
+    transition: background-color 0.2s ease;
+}
+
+#editor:focus {
+    outline: none;
+    border-color: #ddd;
+}
+
+#preview {
+    min-height: 500px;
+    padding: 15px;
+    border: 2px solid #3498db;
+    border-radius: 4px;
+    background: #fafafa;
+    overflow-y: auto;
+    line-height: 1.6;
+}
+
+#preview h1 { font-size: 2em; margin: 0.67em 0; }
+#preview h2 { font-size: 1.5em; margin: 0.75em 0; }
+#preview h3 { font-size: 1.17em; margin: 0.83em 0; }
+#preview p { margin: 1em 0; }
+#preview code { 
+    background: #f4f4f4; 
+    padding: 2px 6px; 
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+}
+#preview pre { 
+    background: #f4f4f4; 
+    padding: 12px; 
+    border-radius: 4px;
+    overflow-x: auto;
+}
+#preview pre code {
+    background: none;
+    padding: 0;
+}
+#preview blockquote {
+    border-left: 4px solid #ddd;
+    padding-left: 16px;
+    margin: 1em 0;
+    color: #666;
+}
+#preview ul, #preview ol {
+    margin: 1em 0;
+    padding-left: 2em;
+}
+
+.actions {
+    padding: 20px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    background: #f8f9fa;
+}
+
+.btn {
+    padding: 12px 32px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-verify {
+    background: #3498db;
+    color: white;
+}
+
+.btn-verify:hover {
+    background: #2980b9;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(52, 152, 219, 0.3);
+}
+
+.btn-send {
+    background: #2ecc71;
+    color: white;
+}
+
+.btn-send:hover {
+    background: #27ae60;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(46, 204, 113, 0.3);
+}
+
+@media (max-width: 768px) {
+    .editor-container {
+        grid-template-columns: 1fr;
+    }
+}
